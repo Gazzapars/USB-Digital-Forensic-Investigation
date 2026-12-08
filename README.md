@@ -1,6 +1,9 @@
 # USB-Digital-Forensic-Investigation
 An investigation I carried out into a USB using autopsy for my university assignment
 
+# Mark
+This was awarded 70/100 which is a first
+
 The investigation involved examining a USB forensic disk
 image using industry-standard digital forensic tools,
 maintaining evidence integrity and documenting findings
